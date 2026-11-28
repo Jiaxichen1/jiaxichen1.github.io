@@ -119,7 +119,7 @@ export const awards = [
     date: "Oct. 2025",
   },
    {
-    org: "First Prize, 2026 CUMCM (National Award)",
+    org: "National Second Prize, 2026 CUMCM (National Award)",
     date: "Nov. 2026",
   },
 ];
